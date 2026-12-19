@@ -13,7 +13,7 @@ function App() {
   
   console.log(id, name, course)
   
-  const BASE_URL = 'https://student-backend-charusat-xpj3.onrender.com/'
+  const BASE_URL = 'https://student-backend-charusat-xpj3.onrender.com'
 
   async function fetchAllStudents(){
     const response = await axios.get(`${BASE_URL}/students`)
@@ -60,7 +60,7 @@ function App() {
 
   async function deleteData(id){
     setId(id)
-    const response = await axios.delete(`http://127.0.0.1:8000/students/${id}`)
+    const response = await axios.delete(`${BASE_URL}/students/${id}`)
     fetchAllStudents()
     window.alert(response.data.detail)
   }
